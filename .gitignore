@@ -1,0 +1,13 @@
+# Lokale Tool-/Editor-Konfiguration
+.claude/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Abhängigkeiten / Logs (das Projekt ist statisch, normalerweise leer)
+node_modules/
+*.log

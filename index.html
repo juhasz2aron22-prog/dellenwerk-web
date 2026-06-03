@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dellenwerk Seiersberg — Hagel, Dellen, Lack & Glas im Großraum Graz</title>
+<meta name="description" content="KFZ-Spezialbetrieb in Seiersberg bei Graz: Hagel- und Dellenentfernung ohne Lackieren, Smart-Repair für Lack & Kratzer, Glas-Reparatur, Interieur-Aufbereitung und komplette Versicherungsabwicklung. Leihwagen während der Reparatur. Fachkundig, rasch, zuverlässig." />
+<meta property="og:title" content="Dellenwerk Seiersberg — Hagel, Dellen, Lack & Glas" />
+<meta property="og:description" content="Ohne Lackieren wieder makellos. Hagel-, Lack-, Glas- und Dellenschäden im Großraum Graz." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<script>document.documentElement.classList.add("js");</script>
+<link rel="stylesheet" href="style.css" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+}}
+</script>
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+<div class="noir-veil"></div>
+<div class="cropframe"><span class="tl"></span><span class="tr"></span><span class="bl"></span><span class="br"></span></div>
+<div class="mm-rail"><span class="mm-label">SCROLL-TIEFE</span><div class="mm-ticks"></div><span class="mm-readout">0.00 mm</span></div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <nav class="wrap nav">
+    <a href="index.html" class="brand" aria-label="Dellenwerk Startseite"><img src="assets/logo.png" alt="Dellenwerk — Lack, Dellen, Glas, Interieur · Graz" class="brand-logo"></a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Start</a>
+      <a href="hagelschaden.html">Hagel &amp; Dellen</a>
+      <a href="lack-kratzer.html">Lack &amp; Kratzer</a>
+      <a href="glas.html">Glas</a>
+      <a href="interieur.html">Interieur</a>
+      <a href="versicherung.html">Versicherung</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="kontakt.html" class="btn btn-primary nav-cta" data-magnetic>Termin anfragen <span class="arr">→</span></a>
+    </div>
+    <button class="nav-toggle" aria-label="Menü"><span></span></button>
+  </nav>
+</header>
+
+<main class="content">
+
+<!-- ============ HERO ============ -->
+<section class="hero wrap" data-hero>
+  <div class="hero-grid">
+    <div>
+      <span class="eyebrow">KFZ-Spezialbetrieb in Seiersberg bei Graz</span>
+      <h1 data-split>
+        <span class="ln"><span>Dellen <span class="accent">raus.</span></span></span>
+        <span class="ln"><span>Lack bleibt.</span></span>
+        <span class="ln"><span>Termin heute.</span></span>
+      </h1>
+      <p class="hero-label">PDR // LACK // GLAS // INTERIEUR — <b>Ohne Lackieren wieder makellos.</b></p>
+      <p class="hero-sub">Hagel-, Lack-, Glas- und Dellenschäden in fachkundiger Hand. Wir reparieren, statt zu tauschen — und kümmern uns auf Wunsch um die komplette Abwicklung mit Ihrer Versicherung. Während der Reparatur bekommen Sie einen Leihwagen.</p>
+      <div class="hero-cta">
+        <a href="kontakt.html" class="btn btn-primary" data-magnetic>Termin anfragen <span class="arr">→</span></a>
+        <a href="tel:+436642234019" class="btn-link"><span class="glyph">☎</span> +43 664 223 4019</a>
+      </div>
+      <div class="hero-toggle">
+        <button class="on" data-heal="damaged">beschädigt</button>
+        <button data-heal="repaired">repariert</button>
+      </div>
+    </div>
+    <div class="hero-status">
+      <div class="phone">+43 664 223 4019</div>
+      <div>office@dellenwerk.at</div>
+      <div class="live-badge"><span class="live-dot" data-live-dot></span> <span data-live-label>Öffnungszeiten</span></div>
+      <div>Mo–Do 07–17 · Fr 07–15</div>
+    </div>
+  </div>
+  <div class="hero-scrollhint">Beim Scrollen verschwindet die Delle</div>
+</section>
+
+<!-- ============ INTRO ============ -->
+<section class="section solid" data-surface="0" data-damage="0.6">
+  <div class="wrap">
+    <div class="intro-split">
+      <div class="reveal">
+        <span class="eyebrow">Wer wir sind</span>
+        <p class="big" style="margin-top:24px">Ihr Auto, <span class="accent">wieder so wie es sein soll.</span></p>
+      </div>
+      <p class="reveal">Dellenwerk ist ein KFZ-Spezialbetrieb an der Triesterstraße in Seiersberg, im Großraum Graz. Wir sind auf das spezialisiert, was die meisten Werkstätten nebenbei machen: Hagelbeulen, Dellen, Kratzer, Steinschläge und die Aufbereitung des Innenraums. Unser Anspruch ist einfach. Wir schauen uns den Schaden ehrlich an, sagen Ihnen klar, was sinnvoll ist, und erledigen die Arbeit sauber. Wo es geht, reparieren wir, ohne zu lackieren oder ganze Teile zu tauschen — schonender für Ihr Fahrzeug und für Ihr Geldbörsel.</p>
+    </div>
+    <div class="stats">
+      <div class="stat reveal"><div class="v">Lackieren?</div><div class="l">Bei Dellen meist nein.</div><span class="corner"></span></div>
+      <div class="stat reveal"><div class="v">Reparieren</div><div class="l">statt teuer tauschen</div><span class="corner"></span></div>
+      <div class="stat reveal"><div class="v">Leihwagen</div><div class="l">während der Reparatur</div><span class="corner"></span></div>
+      <div class="stat reveal"><div class="v">Versicherung</div><div class="l">komplette Abwicklung</div><span class="corner"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LEISTUNGEN ============ -->
+<section class="section solid" id="leistungen">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-index reveal"><span class="num">01–05</span> / LEISTUNGEN</div>
+      <div class="reveal"><h2>Was wir wieder<br>herstellen</h2><p>Fünf Spezialgebiete, ein Anspruch: reparieren statt tauschen, ehrlich beraten, sauber arbeiten.</p></div>
+    </div>
+
+    <a class="svc-block reveal" href="hagelschaden.html" data-surface="0" data-damage="1.0">
+      <div class="svc-num">01</div>
+      <div class="svc-body">
+        <h3>Hagel &amp; Dellen</h3>
+        <div class="tag">Beulen raus, Lack bleibt original.</div>
+        <p>Mit der lackschonenden Dellentechnik (PDR) drücken wir Hagelbeulen und Parkdellen von innen wieder heraus — ohne Spachteln, ohne Nachlackieren. Der Originallack bleibt, das Auto behält seinen Wert.</p>
+        <div class="svc-mini">
+          <span class="step"><b>01</b> Schaden ansehen</span><span class="step"><b>02</b> Klares Angebot</span><span class="step"><b>03</b> Reparatur</span>
+        </div>
+        <span class="svc-more">Mehr erfahren <span class="arr">→</span></span>
+      </div>
+    </a>
+
+    <a class="svc-block reveal" href="lack-kratzer.html" data-surface="1" data-damage="1.0">
+      <div class="svc-num">02</div>
+      <div class="svc-body">
+        <h3>Lack &amp; Kratzer</h3>
+        <div class="tag">Von der Kleinst-Stelle bis zur ganzen Fläche.</div>
+        <p>Nicht jeder Lackschaden braucht eine Komplettlackierung. Mit Smart-Repair beheben wir kleine und mittlere Stellen punktgenau — und wenn mehr nötig ist, lackieren wir farbgenau die ganze Fläche.</p>
+        <div class="svc-mini">
+          <span class="step"><b>01</b> Beurteilen</span><span class="step"><b>02</b> Farbgenau</span><span class="step"><b>03</b> Sauberer Übergang</span>
+        </div>
+        <span class="svc-more">Mehr erfahren <span class="arr">→</span></span>
+      </div>
+    </a>
+
+    <a class="svc-block reveal" href="glas.html" data-surface="2" data-damage="1.0">
+      <div class="svc-num">03</div>
+      <div class="svc-body">
+        <h3>Glas-Reparatur</h3>
+        <div class="tag">Steinschlag reparieren, bevor der Riss kommt.</div>
+        <p>Aus einem kleinen Steinschlag wird schnell ein langer Riss. Ist der Schaden klein genug, reparieren wir den Einschlag, statt die ganze Scheibe zu tauschen — günstiger, schneller, und die Originalscheibe bleibt.</p>
+        <div class="svc-mini">
+          <span class="step"><b>01</b> Prüfen</span><span class="step"><b>02</b> Füllen</span><span class="step"><b>03</b> Stabilisieren</span>
+        </div>
+        <span class="svc-more">Mehr erfahren <span class="arr">→</span></span>
+      </div>
+    </a>
+
+    <a class="svc-block reveal" href="interieur.html" data-surface="3" data-damage="0.6" data-roughness="0.5">
+      <div class="svc-num">04</div>
+      <div class="svc-body">
+        <h3>Interieur</h3>
+        <div class="tag">Innen wieder wie neu.</div>
+        <p>Abgenutztes Lenkrad, Risse im Armaturenbrett, Druckstellen an der Verkleidung. Wir bereiten den Innenraum fachgerecht auf und bessern Schäden aus, statt teure Teile komplett zu tauschen.</p>
+        <div class="svc-mini">
+          <span class="step"><b>01</b> Ansehen</span><span class="step"><b>02</b> Ausbessern</span><span class="step"><b>03</b> Auffrischen</span>
+        </div>
+        <span class="svc-more">Mehr erfahren <span class="arr">→</span></span>
+      </div>
+    </a>
+
+    <a class="svc-block reveal" href="versicherung.html" data-surface="0" data-damage="0.4">
+      <div class="svc-num">05</div>
+      <div class="svc-body">
+        <h3>Versicherung</h3>
+        <div class="tag">Sie bringen das Auto, wir den Papierkram.</div>
+        <p>Wir übernehmen die komplette Schadensabwicklung mit allen großen Versicherern — Allianz, Donau, UNIQA, Generali u.&nbsp;a. Sie sparen sich Telefonate, Formulare und Schriftverkehr.</p>
+        <div class="svc-mini">
+          <span class="step"><b>01</b> Melden</span><span class="step"><b>02</b> Abwickeln</span><span class="step"><b>03</b> Reparieren</span>
+        </div>
+        <span class="svc-more">Mehr erfahren <span class="arr">→</span></span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- ============ ABLAUF ============ -->
+<section class="section solid">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-index reveal"><span class="num">06</span> / ABLAUF</div>
+      <div class="reveal"><h2>So läuft es<br>bei uns ab</h2><p>Vier Schritte, kein Drumherumreden — von der ersten Anfrage bis zur Übergabe.</p></div>
+    </div>
+    <div class="process">
+      <div class="axis-fill"></div>
+      <div class="proc-step"><div class="node"></div><div class="pnum">01</div><h4>Schaden ansehen</h4><p>Sie kommen an der Triesterstraße vorbei oder schicken uns Fotos. Wir begutachten den Schaden und sagen Ihnen ehrlich, was sinnvoll ist.</p></div>
+      <div class="proc-step"><div class="node"></div><div class="pnum">02</div><h4>Klares Angebot</h4><p>Sie bekommen eine nachvollziehbare Einschätzung, ohne Überraschungen. Bei Versicherungsfällen klären wir vorab die Kostenübernahme.</p></div>
+      <div class="proc-step"><div class="node"></div><div class="pnum">03</div><h4>Reparatur</h4><p>Wir erledigen die Arbeit fachgerecht und rasch. Wo es geht, reparieren wir, statt zu tauschen. Auf Wunsch mit Leihwagen.</p></div>
+      <div class="proc-step"><div class="node"></div><div class="pnum">04</div><h4>Übergabe</h4><p>Sie holen Ihr Fahrzeug ab, wieder so wie es sein soll. Den Papierkram mit der Versicherung haben wir bei Bedarf bereits erledigt.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VERSICHERUNG ============ -->
+<section class="section solid" data-surface="0" data-damage="0.3">
+  <div class="wrap">
+    <div class="ins">
+      <div class="reveal">
+        <span class="eyebrow">Versicherung</span>
+        <h2 style="font-size:clamp(28px,4vw,52px);text-transform:uppercase;margin-top:18px">Überlassen Sie uns die Abwicklung</h2>
+        <p style="margin-top:20px">Wir wickeln Schäden mit allen großen Versicherern komplett ab. Sie melden uns den Schaden, wir klären die Kostenübernahme, reichen die Unterlagen ein und reparieren Ihr Fahrzeug. Während der Reparatur bekommen Sie auf Wunsch einen Leihwagen — so bleibt Ihnen der Aufwand erspart und Sie bleiben mobil.</p>
+        <a href="versicherung.html" class="btn btn-ghost" style="margin-top:28px" data-magnetic>Mehr zur Abwicklung <span class="arr">→</span></a>
+      </div>
+      <div class="ins-logos real reveal">
+        <img src="assets/ins-allianz.png" alt="Allianz" loading="lazy">
+        <img src="assets/ins-uniqa.png" alt="UNIQA" loading="lazy">
+        <img src="assets/ins-generali.png" alt="Generali" loading="lazy">
+        <img src="assets/ins-donau.png" alt="Donau Versicherung" loading="lazy">
+        <img src="assets/ins-grawe.png" alt="Grazer Wechselseitige (GRAWE)" loading="lazy">
+        <img src="assets/ins-wiener.png" alt="Wiener Städtische" loading="lazy">
+        <img src="assets/ins-zurich.png" alt="Zürich Versicherung" loading="lazy">
+        <img src="assets/ins-helvetia.png" alt="Helvetia" loading="lazy">
+        <img src="assets/ins-vav.png" alt="VAV Versicherung" loading="lazy">
+        <img src="assets/ins-basler.png" alt="Basler Versicherung" loading="lazy">
+        <img src="assets/ins-wuestenrot.png" alt="Wüstenrot" loading="lazy">
+        <img src="assets/ins-ooev.png" alt="Oberösterreichische Versicherung" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ÜBER ============ -->
+<section class="section solid">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-index reveal"><span class="num">07</span> / ÜBER UNS</div>
+      <div class="reveal"><h2>Über<br>Dellenwerk</h2></div>
+    </div>
+    <div class="about">
+      <p class="reveal">Dellenwerk ist ein KFZ-Spezialbetrieb in Seiersberg im Großraum Graz, geführt von Inhaber Thomas Reinprecht. Wir haben uns auf das spezialisiert, worauf es bei Hagel-, Lack-, Glas- und Dellenschäden ankommt: handwerkliche Sorgfalt und der ehrliche Blick darauf, was wirklich nötig ist. Wo es geht, reparieren wir, statt teuer zu tauschen oder unnötig zu lackieren. Das schont Ihr Fahrzeug, erhält den Wert und kommt schneller wieder auf die Straße.</p>
+      <div class="owner-note reveal">
+        <p>„Mir ist wichtig, dass Sie nach dem Termin wissen, was an Ihrem Auto gemacht wurde und warum. Kein Drumherumreden, keine Arbeit, die nicht sein muss. Fachkundig, rasch und zuverlässig — so wie man es sich von einem Handwerksbetrieb erwartet.“</p>
+        <cite>— Thomas Reinprecht, Inhaber</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<section class="cta-band wrap" data-surface="0" data-damage="0.0">
+  <span class="eyebrow" style="justify-content:center">Termin anfragen</span>
+  <h2 class="reveal" style="margin-top:18px">Schaden am Auto?<br>Reden wir Klartext.</h2>
+  <p class="reveal">Rufen Sie an, schreiben Sie uns oder kommen Sie an der Triesterstraße vorbei. Wir sehen uns den Schaden an und sagen Ihnen ehrlich, was sich machen lässt.</p>
+  <div class="hero-cta reveal">
+    <a href="kontakt.html" class="btn btn-primary" data-magnetic>Zum Kontakt <span class="arr">→</span></a>
+    <a href="tel:+436642234019" class="btn-link"><span class="glyph">☎</span> +43 664 223 4019</a>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer content">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Dellenwerk" class="footer-logo">
+        <p>KFZ-Spezialbetrieb, Inhaber Thomas Reinprecht. Hagel- &amp; Dellenentfernung, Lack &amp; Smart-Repair, Glas-Reparatur, Interieur-Aufbereitung und komplette Versicherungsabwicklung im Großraum Graz.</p>
+        <svg class="panther" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 26 Q10 14 20 12 Q26 10 30 6 L29 12 Q34 14 35 20 Q30 18 27 20 Q24 30 14 32 Q8 32 6 26 Z"/></svg>
+      </div>
+      <div>
+        <h5>Leistungen</h5>
+        <a href="hagelschaden.html">Hagel &amp; Dellen</a>
+        <a href="lack-kratzer.html">Lack &amp; Kratzer</a>
+        <a href="glas.html">Glas-Reparatur</a>
+        <a href="interieur.html">Interieur</a>
+        <a href="versicherung.html">Versicherung</a>
+      </div>
+      <div>
+        <h5>Kontakt</h5>
+        <a href="tel:+436642234019">+43 664 223 4019</a>
+        <a href="mailto:office@dellenwerk.at">office@dellenwerk.at</a>
+        <p>Triesterstraße 488<br>A-8055 Seiersberg</p>
+      </div>
+      <div>
+        <h5>Öffnungszeiten</h5>
+        <p>Mo–Do: 07:00–17:00</p>
+        <p>Fr: 07:00–15:00</p>
+        <p>Sa, So: geschlossen</p>
+        <p class="live-badge" style="margin-top:8px"><span class="live-dot" data-live-dot></span> <span data-live-label></span></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Dellenwerk · Fachkundig. Rasch. Zuverlässig.</span>
+      <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

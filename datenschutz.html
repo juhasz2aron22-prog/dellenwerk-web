@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Datenschutzerklärung — Dellenwerk Seiersberg</title>
+<meta name="description" content="Datenschutzerklärung von Dellenwerk: welche Daten beim Kontakt und über das Anfrageformular verarbeitet werden, Rechtsgrundlagen und Betroffenenrechte nach DSGVO." />
+<script>document.documentElement.classList.add("js");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+}}
+</script>
+</head>
+<body data-surface-mode="clean">
+
+<canvas id="bg-canvas"></canvas>
+<div class="noir-veil"></div>
+<div class="cropframe"><span class="tl"></span><span class="tr"></span><span class="bl"></span><span class="br"></span></div>
+<div class="mm-rail"><span class="mm-label">SCROLL-TIEFE</span><div class="mm-ticks"></div><span class="mm-readout">0.00 mm</span></div>
+
+<header class="site-header">
+  <nav class="wrap nav">
+    <a href="index.html" class="brand" aria-label="Dellenwerk Startseite"><img src="assets/logo.png" alt="Dellenwerk — Lack, Dellen, Glas, Interieur · Graz" class="brand-logo"></a>
+    <div class="nav-links">
+      <a href="index.html">Start</a>
+      <a href="hagelschaden.html">Hagel &amp; Dellen</a>
+      <a href="lack-kratzer.html">Lack &amp; Kratzer</a>
+      <a href="glas.html">Glas</a>
+      <a href="interieur.html">Interieur</a>
+      <a href="versicherung.html">Versicherung</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="kontakt.html" class="btn btn-primary nav-cta" data-magnetic>Termin anfragen <span class="arr">→</span></a>
+    </div>
+    <button class="nav-toggle" aria-label="Menü"><span></span></button>
+  </nav>
+</header>
+
+<main class="content">
+
+<section class="page-hero wrap">
+  <div class="breadcrumb"><a href="index.html">Start</a><span class="sep">/</span>Datenschutz</div>
+  <span class="eyebrow">Rechtliches</span>
+  <h1>Datenschutz­erklärung</h1>
+</section>
+
+<section class="section solid">
+  <div class="wrap">
+    <div class="legal reveal">
+
+      <h2>1. Verantwortlicher</h2>
+      <p>Verantwortlich für die Datenverarbeitung im Sinne der Datenschutz-Grundverordnung (DSGVO) und des österreichischen Datenschutzgesetzes (DSG) ist:</p>
+      <p>
+        Dellenwerk — Thomas Reinprecht<br>
+        Triesterstraße 488<br>
+        A-8055 Seiersberg<br>
+        Telefon: <a href="tel:+436642234019">+43 664 223 4019</a><br>
+        E-Mail: <a href="mailto:office@dellenwerk.at">office@dellenwerk.at</a>
+      </p>
+
+      <h2>2. Verarbeitung beim Kontakt und über das Anfrageformular</h2>
+      <p>Wenn Sie uns kontaktieren — telefonisch, per E-Mail oder über das Anfrageformular auf dieser Website — verarbeiten wir die von Ihnen übermittelten Daten, um Ihre Anfrage zu bearbeiten.</p>
+      <p>Bitte beachten Sie, wie das Anfrageformular auf dieser Website technisch funktioniert: Das Formular speichert <strong>keine Daten auf einem Server dieser Website</strong>. Stattdessen öffnet es beim Absenden Ihr eigenes E-Mail-Programm (mailto) mit einer vorausgefüllten Nachricht. Die Anfrage wird also als ganz normale E-Mail von Ihrem eigenen Postfach an <a href="mailto:office@dellenwerk.at">office@dellenwerk.at</a> gesendet. Erst mit dem Versand dieser E-Mail erhalten wir Ihre Daten; eine darüber hinausgehende Erfassung durch die Website findet nicht statt.</p>
+      <p>Dabei werden — je nachdem, was Sie angeben — insbesondere folgende Daten verarbeitet:</p>
+      <ul>
+        <li>Name</li>
+        <li>E-Mail-Adresse</li>
+        <li>Telefonnummer</li>
+        <li>Angaben zum Fahrzeug</li>
+        <li>Beschreibung des Schadens</li>
+        <li>gegebenenfalls Angaben zu Ihrer Versicherung</li>
+      </ul>
+      <p><strong>Zweck:</strong> Bearbeitung und Beantwortung Ihrer Anfrage sowie die Vorbereitung und Durchführung einer möglichen Reparatur.</p>
+      <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Durchführung vorvertraglicher Maßnahmen bzw. Erfüllung eines Vertrags) sowie Art. 6 Abs. 1 lit. f DSGVO (unser berechtigtes Interesse an der Beantwortung von Anfragen).</p>
+
+      <h2>3. Hosting und Server-Logfiles</h2>
+      <p>Diese Website wird bei einem externen Dienstleister gehostet: [Hosting-Anbieter]. Beim Aufruf der Website werden durch den Hosting-Anbieter automatisch technische Zugriffsdaten in sogenannten Server-Logfiles erfasst. Dazu können insbesondere gehören: IP-Adresse, Datum und Uhrzeit des Zugriffs, aufgerufene Seite, übertragene Datenmenge, verwendeter Browser und Betriebssystem sowie die zuvor besuchte Seite (Referrer).</p>
+      <p>Diese Daten dienen dem technischen Betrieb, der Sicherheit und der Stabilität der Website. <strong>Rechtsgrundlage</strong> ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse am sicheren und störungsfreien Betrieb der Website). Nähere Einzelheiten und gegebenenfalls einen Auftragsverarbeitungsvertrag mit dem Hosting-Anbieter sind unter [Hinweis ergänzen] zu finden.</p>
+
+      <h2>4. Externe Dienste (Schriften und Skripte)</h2>
+      <p>Diese Website bindet externe Dienste ein, um Schriften und Skripte zu laden:</p>
+      <ul>
+        <li><strong>Google Fonts</strong> (Google Ireland Limited) zum Laden der verwendeten Schriftarten.</li>
+        <li><strong>jsDelivr (CDN)</strong> zum Laden von Programmbibliotheken und Skripten.</li>
+      </ul>
+      <p>Beim Laden dieser Inhalte stellt Ihr Browser eine direkte Verbindung zu den Servern des jeweiligen Anbieters her. Dabei kann Ihre <strong>IP-Adresse</strong> an den jeweiligen Anbieter übertragen werden, da diese technisch notwendig ist, um die Inhalte an Ihren Browser auszuliefern. Auf den Umfang der dort erfolgenden Datenverarbeitung haben wir keinen Einfluss.</p>
+      <p><strong>Rechtsgrundlage</strong> ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer ansprechenden und technisch einwandfreien Darstellung der Website). Sofern eine Einwilligung erforderlich ist, erfolgt die Einbindung auf Grundlage von Art. 6 Abs. 1 lit. a DSGVO. Hinweis: Eine datenschutzfreundlichere Alternative ist die lokale Einbindung von Schriften und Skripten; ob dies umgesetzt werden soll, ist noch zu prüfen [Hinweis ergänzen].</p>
+
+      <h2>5. Speicherdauer</h2>
+      <p>Wir verarbeiten und speichern personenbezogene Daten nur so lange, wie es für die jeweiligen Zwecke erforderlich ist. Anfragen und damit verbundene Korrespondenz speichern wir, bis die Anfrage abschließend bearbeitet ist, bzw. so lange, wie es für eine etwaige Geschäftsbeziehung notwendig ist. Darüber hinaus speichern wir Daten, soweit und solange wir dazu gesetzlich verpflichtet sind (insbesondere steuer- und unternehmensrechtliche Aufbewahrungsfristen). Konkrete Fristen: [in Jahren ergänzen]. Server-Logfiles werden nach [Zeitraum ergänzen] gelöscht.</p>
+
+      <h2>6. Ihre Rechte</h2>
+      <p>Sie haben nach der DSGVO folgende Rechte in Bezug auf die Sie betreffenden personenbezogenen Daten:</p>
+      <ul>
+        <li>Recht auf Auskunft (Art. 15 DSGVO)</li>
+        <li>Recht auf Berichtigung (Art. 16 DSGVO)</li>
+        <li>Recht auf Löschung (Art. 17 DSGVO)</li>
+        <li>Recht auf Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
+        <li>Recht auf Datenübertragbarkeit (Art. 20 DSGVO)</li>
+        <li>Recht auf Widerspruch gegen die Verarbeitung (Art. 21 DSGVO)</li>
+      </ul>
+      <p>Zur Ausübung dieser Rechte genügt eine formlose Nachricht an die oben unter Punkt 1 genannten Kontaktdaten.</p>
+      <p>Wenn Sie der Ansicht sind, dass die Verarbeitung Ihrer Daten gegen das Datenschutzrecht verstößt, haben Sie das Recht auf Beschwerde bei einer Aufsichtsbehörde. Zuständige Aufsichtsbehörde in Österreich ist die Österreichische Datenschutzbehörde, Barichgasse 40–42, 1030 Wien, <a href="https://www.dsb.gv.at" target="_blank" rel="noopener">dsb.gv.at</a>.</p>
+
+      <h2>Hinweis</h2>
+      <p>Diese Datenschutzerklärung enthält Platzhalter [in eckigen Klammern], die vor der Veröffentlichung durch die tatsächlichen Angaben zu ersetzen sind. Die Erklärung ist vor der Veröffentlichung rechtlich zu prüfen und an die tatsächlich eingesetzten Dienste und Verarbeitungsvorgänge anzupassen.</p>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer content">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Dellenwerk" class="footer-logo">
+        <p>KFZ-Spezialbetrieb, Inhaber Thomas Reinprecht. Hagel- &amp; Dellenentfernung, Lack &amp; Smart-Repair, Glas-Reparatur, Interieur-Aufbereitung und komplette Versicherungsabwicklung im Großraum Graz.</p>
+        <svg class="panther" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 26 Q10 14 20 12 Q26 10 30 6 L29 12 Q34 14 35 20 Q30 18 27 20 Q24 30 14 32 Q8 32 6 26 Z"/></svg>
+      </div>
+      <div>
+        <h5>Leistungen</h5>
+        <a href="hagelschaden.html">Hagel &amp; Dellen</a>
+        <a href="lack-kratzer.html">Lack &amp; Kratzer</a>
+        <a href="glas.html">Glas-Reparatur</a>
+        <a href="interieur.html">Interieur</a>
+        <a href="versicherung.html">Versicherung</a>
+      </div>
+      <div>
+        <h5>Kontakt</h5>
+        <a href="tel:+436642234019">+43 664 223 4019</a>
+        <a href="mailto:office@dellenwerk.at">office@dellenwerk.at</a>
+        <p>Triesterstraße 488<br>A-8055 Seiersberg</p>
+      </div>
+      <div>
+        <h5>Öffnungszeiten</h5>
+        <p>Mo–Do: 07:00–17:00</p>
+        <p>Fr: 07:00–15:00</p>
+        <p>Sa, So: geschlossen</p>
+        <p class="live-badge" style="margin-top:8px"><span class="live-dot" data-live-dot></span> <span data-live-label></span></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Dellenwerk · Fachkundig. Rasch. Zuverlässig.</span>
+      <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Glas-Reparatur statt Kompletttausch — Dellenwerk Seiersberg</title>
+<meta name="description" content="Steinschlag in der Windschutzscheibe reparieren, bevor ein Riss entsteht — günstiger und schneller als ein Kompletttausch, erhält die Originalscheibe. Mit Versicherungsabwicklung. Dellenwerk in Seiersberg bei Graz." />
+<script>document.documentElement.classList.add("js");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+}}
+</script>
+</head>
+<body data-surface-mode="glass">
+
+<canvas id="bg-canvas"></canvas>
+<div class="noir-veil"></div>
+<div class="cropframe"><span class="tl"></span><span class="tr"></span><span class="bl"></span><span class="br"></span></div>
+<div class="mm-rail"><span class="mm-label">SCROLL-TIEFE</span><div class="mm-ticks"></div><span class="mm-readout">0.00 mm</span></div>
+
+<header class="site-header">
+  <nav class="wrap nav">
+    <a href="index.html" class="brand" aria-label="Dellenwerk Startseite"><img src="assets/logo.png" alt="Dellenwerk — Lack, Dellen, Glas, Interieur · Graz" class="brand-logo"></a>
+    <div class="nav-links">
+      <a href="index.html">Start</a>
+      <a href="hagelschaden.html">Hagel &amp; Dellen</a>
+      <a href="lack-kratzer.html">Lack &amp; Kratzer</a>
+      <a href="glas.html" class="active">Glas</a>
+      <a href="interieur.html">Interieur</a>
+      <a href="versicherung.html">Versicherung</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="kontakt.html" class="btn btn-primary nav-cta" data-magnetic>Termin anfragen <span class="arr">→</span></a>
+    </div>
+    <button class="nav-toggle" aria-label="Menü"><span></span></button>
+  </nav>
+</header>
+
+<main class="content">
+
+<section class="page-hero wrap">
+  <div class="breadcrumb"><a href="index.html">Start</a><span class="sep">/</span>Glas</div>
+  <span class="eyebrow">Leistung 03 — Steinschlag-Reparatur</span>
+  <h1>Glas-Reparatur statt Kompletttausch</h1>
+  <p class="tag">Steinschlag reparieren, bevor der Riss kommt.</p>
+  <p class="lead">Ein Steinschlag in der Windschutzscheibe ist mehr als ein Schönheitsfehler. Aus einem kleinen Einschlag wird schnell ein langer Riss, und dann hilft nur noch der teure Kompletttausch. Wenn der Schaden klein genug und an der richtigen Stelle ist, reparieren wir den Steinschlag, statt die ganze Scheibe zu tauschen. Das ist günstiger, schneller und erhält die original verbaute Scheibe. Kommen Sie damit lieber früher als später vorbei.</p>
+</section>
+
+<section class="section solid">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-index reveal"><span class="num">03</span> / GLAS</div>
+      <div class="reveal"><h2>Ihre Vorteile</h2><p>Reparieren statt tauschen — solange der Schaden klein genug ist.</p></div>
+    </div>
+    <ul class="bullets">
+      <li class="reveal">Steinschlag-Reparatur statt teurem Kompletttausch, wenn möglich</li>
+      <li class="reveal">Erhält die original verbaute Scheibe</li>
+      <li class="reveal">Stoppt das Weiterreißen, bevor ein langer Riss entsteht</li>
+      <li class="reveal">Schnell erledigt, oft am selben Tag machbar</li>
+      <li class="reveal">Ehrliche Auskunft, wenn ein Tausch doch die bessere Wahl ist</li>
+      <li class="reveal">Auf Wunsch Versicherungsabwicklung</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section solid">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-index reveal"><span class="num">04</span> / ABLAUF</div>
+      <div class="reveal"><h2>So gehen wir vor</h2><p>Vier Schritte von der ersten Begutachtung bis zur Übergabe.</p></div>
+    </div>
+    <div class="process">
+      <div class="axis-fill"></div>
+      <div class="proc-step"><div class="node"></div><div class="pnum">01</div><h4>Schaden ansehen</h4><p>Wir prüfen Größe und Lage des Steinschlags und sagen Ihnen, ob sich eine Reparatur lohnt oder ein Tausch sinnvoller ist.</p></div>
+      <div class="proc-step"><div class="node"></div><div class="pnum">02</div><h4>Klares Angebot</h4><p>Sie bekommen von uns eine ehrliche Einschätzung. Bei Versicherungsfällen klären wir die Kostenübernahme.</p></div>
+      <div class="proc-step"><div class="node"></div><div class="pnum">03</div><h4>Reparatur</h4><p>Wir füllen den Einschlag fachgerecht, stabilisieren die Stelle und stoppen so das Weiterreißen.</p></div>
+      <div class="proc-step"><div class="node"></div><div class="pnum">04</div><h4>Übergabe</h4><p>Klare Sicht, stabile Scheibe — und das ohne den Aufwand eines kompletten Scheibentauschs.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band wrap">
+  <span class="eyebrow" style="justify-content:center">Termin anfragen</span>
+  <h2 class="reveal" style="margin-top:18px">Steinschlag prüfen lassen</h2>
+  <p class="reveal">Je früher, desto besser: Kommen Sie mit dem Steinschlag vorbei, bevor daraus ein Riss wird.</p>
+  <div class="hero-cta reveal">
+    <a href="kontakt.html" class="btn btn-primary" data-magnetic>Zum Kontakt <span class="arr">→</span></a>
+    <a href="tel:+436642234019" class="btn-link"><span class="glyph">☎</span> +43 664 223 4019</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer content">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Dellenwerk" class="footer-logo">
+        <p>KFZ-Spezialbetrieb, Inhaber Thomas Reinprecht. Hagel- &amp; Dellenentfernung, Lack &amp; Smart-Repair, Glas-Reparatur, Interieur-Aufbereitung und komplette Versicherungsabwicklung im Großraum Graz.</p>
+        <svg class="panther" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 26 Q10 14 20 12 Q26 10 30 6 L29 12 Q34 14 35 20 Q30 18 27 20 Q24 30 14 32 Q8 32 6 26 Z"/></svg>
+      </div>
+      <div>
+        <h5>Leistungen</h5>
+        <a href="hagelschaden.html">Hagel &amp; Dellen</a>
+        <a href="lack-kratzer.html">Lack &amp; Kratzer</a>
+        <a href="glas.html">Glas-Reparatur</a>
+        <a href="interieur.html">Interieur</a>
+        <a href="versicherung.html">Versicherung</a>
+      </div>
+      <div>
+        <h5>Kontakt</h5>
+        <a href="tel:+436642234019">+43 664 223 4019</a>
+        <a href="mailto:office@dellenwerk.at">office@dellenwerk.at</a>
+        <p>Triesterstraße 488<br>A-8055 Seiersberg</p>
+      </div>
+      <div>
+        <h5>Öffnungszeiten</h5>
+        <p>Mo–Do: 07:00–17:00</p>
+        <p>Fr: 07:00–15:00</p>
+        <p>Sa, So: geschlossen</p>
+        <p class="live-badge" style="margin-top:8px"><span class="live-dot" data-live-dot></span> <span data-live-label></span></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Dellenwerk · Fachkundig. Rasch. Zuverlässig.</span>
+      <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
