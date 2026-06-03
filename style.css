@@ -407,6 +407,22 @@ html.js .reveal { opacity: 0; transform: translateY(24px); }
 .anfahrt .map-meta .routes b { color: var(--accent); }
 @media (max-width: 820px) { .anfahrt { grid-template-columns: 1fr; gap: var(--s4); } }
 
+/* ---------- content photos ---------- */
+.media-card { position: relative; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; background: var(--surface); }
+.media-card img { width: 100%; height: auto; max-height: 540px; object-fit: cover; display: block; }
+.media-card .corner-tl, .media-card .corner-br { position: absolute; width: 16px; height: 16px; border-color: var(--accent); z-index: 2; }
+.media-card .corner-tl { top: 10px; left: 10px; border-top: 2px solid; border-left: 2px solid; }
+.media-card .corner-br { bottom: 10px; right: 10px; border-bottom: 2px solid; border-right: 2px solid; }
+
+/* service blocks with photo (home) */
+.svc-block.has-img { grid-template-columns: 300px 1fr; align-items: center; }
+.svc-media { position: relative; border: 1px solid var(--border); border-radius: 5px; overflow: hidden; }
+.svc-media img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; transition: transform .6s var(--ease); }
+.svc-block:hover .svc-media img { transform: scale(1.05); }
+.svc-media .svc-num { position: absolute; left: 12px; bottom: 0; font-size: 60px; line-height: 1; color: #fff; -webkit-text-stroke: 0; text-shadow: 0 2px 20px rgba(0,0,0,0.75); }
+.svc-block.has-img:hover .svc-num { color: #fff; -webkit-text-stroke: 0; }
+@media (max-width: 760px) { .svc-block.has-img { grid-template-columns: 1fr; } .svc-media .svc-num { font-size: 48px; } }
+
 @media (prefers-reduced-motion: reduce) {
   * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
   .reveal { opacity: 1; transform: none; }

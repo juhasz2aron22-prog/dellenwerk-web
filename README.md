@@ -34,8 +34,10 @@ npx serve .
    - `ins-*.png` — 12 valódi biztosító-logó (Allianz, UNIQA, Generali, Donau, GRAWE,
      Wiener Städtische, Zürich, Helvetia, VAV, Basler, Wüstenrot, OÖV) a Versicherung
      szekcióban. A tényleges partnerlistát érdemes a tulajjal megerősíteni.
-   - Ami még hiányzik: valódi **műhely-/munkafotók** (vorher/nachher) — ha vannak,
-     beilleszthetők a Leistung-oldalakra.
+   - `photo-*.jpg` / `slider-*.jpg` — a dellenwerk.at valódi szakfotói (jégkáros
+     felület, polírozás, szélvédő-javítás, bőr-belső, Unfallbericht) a kezdőlap
+     szolgáltatás-blokkjaiban és minden Leistung-oldal hero alatt.
+   - Ami még jó lenne: saját **vorher/nachher** (előtte–utána) munkafotók, ha vannak.
 
 ## Megjegyzés
 A `.reveal` elemek csak akkor rejtettek, ha fut a JS (`html.js`), és van egy
